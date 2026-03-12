@@ -1,0 +1,9 @@
+site_name: Documentación Proxmox
+site_description: Instalación y gestión básica de servidores con Proxmox VE
+site_author: Ruben Herrero
+
+nav:
+  - Inicio: index.md
+  - Instalación: instalacion.md
+  - Configuración inicial: configuracion.md
+  - Máquinas virtuales: maquinas_virtuales.md
